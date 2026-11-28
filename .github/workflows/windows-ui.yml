@@ -98,3 +98,9 @@ jobs:
 
           python -E -s lab/windows/url_batch.py --self-test
           if ($LASTEXITCODE -ne 0) { throw 'URL batch process regressions failed' }
+
+      - name: Run offline EML intake regressions
+        shell: powershell
+        run: |
+          python -I lab/windows/mail_intake.py --self-test
+          if ($LASTEXITCODE -ne 0) { throw 'EML intake regressions failed' }
