@@ -12,11 +12,11 @@ in sviluppo
 non pubblicata
 
 ## Prossimi passi
-1. V0.1 Alpha approvata provvisoriamente dal titolare; sviluppare V0.2 AV/EDR/XDR e lotti successivi senza blocchi indipendenti. Congelare i candidati solo dopo test e review.
+1. V0.1 approvata provvisoriamente; completare e validare cumulativamente V0.1–V0.4 secondo docs/V04_ACCEPTANCE.md.
 2. Completare provenienza, licenze, linkage e laboratorio del motore AV.
 3. Collaudare installazione e rimozione su VM Windows client isolata.
 4. Ottenere firma attendibile e revisione indipendente prima di ogni distribuzione.
-5. Proseguire V0.3–V1.0 secondo MASTER_PLAN, senza dichiarare capacità non validate.
+5. Dopo i gate cumulativi V0.4 proseguire V0.5–V1.0 secondo MASTER_PLAN; nessuna build intermedia superflua.
 
 ## Blocchi
 - Revisione indipendente, firma di distribuzione, laboratorio Windows client e motore AV nativo non ancora validati.
@@ -52,3 +52,5 @@ Segue la versione **1.1.0** (`LINEE_GUIDA.md`).
 - 2026-11-28 [Codex] ADE-106: lotto V0.3 indipendente, correlazione offline firewall/DNS/VPN con otto test sintetici locali; nessuna protezione di rete effettiva o integrazione UI ancora verificata.
 
 - 2026-11-28 [Codex] ADE-107: lotto V0.4 indipendente, controllo strutturale URL offline con 10 test sintetici locali; nessuna verifica reputazione, autorizzazione navigazione o integrazione browser; V0.2/V0.3 in consolidamento.
+
+- 2026-11-28 [Codex] ADE-108: matrice di accettazione cumulativa V0.4; CLI batch URL offline con test di processo e correzione di autorità ambigue. 17 test sintetici locali passati; non integrazione browser, non candidato validato.

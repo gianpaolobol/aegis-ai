@@ -27,3 +27,6 @@ Threat coverage: hostile agents, adaptive malware, ransomware, phishing, deepfak
 
 ## [Codex] Owner milestone decision — 2026-11-28
 V0.1 Alpha provisionally accepted by owner for development progression only, not technical validation or distribution. Active V0.2 AV/antimalware/EDR/XDR; V0.3 network/VPN/firewall/DNS/Wi-Fi; V0.4 phishing/browser/email/account; V0.5 AI/MCP/API/OAuth; V0.6 AAIS; V0.7 ALIS/AGCE; V0.8 platform consolidation; V0.9 integration/benchmarks; V1.0 RC cumulative validation; V1.0 only after verified gates. Earlier Windows-alpha-first wording means distribution priority, not a blocker for independent lots. Full scope remains. No build merely for milestone labels. V0.1 client lab, trusted signature, licenses, native AV, independent review and exact candidate tests remain release gates.
+
+## [Codex] Owner correction — cumulative V0.4 gate, 2026-11-28
+Complete all V0.1–V0.4 functional requirements, then validate them on one consolidated candidate before operational V0.5 work. The earlier progression decision is superseded at this boundary. See [V0.4 acceptance matrix](V04_ACCEPTANCE.md). No scope reduction to diagnostics, no interim build per version, no physical/store gate waiver. Keep V0.5–V1.0 roadmap unchanged. Windows first; report each OS capability separately.

@@ -95,3 +95,6 @@ jobs:
 
           python -I lab/windows/url_advisory.py
           if ($LASTEXITCODE -ne 0) { throw 'URL advisory regressions failed' }
+
+          python -E -s lab/windows/url_batch.py --self-test
+          if ($LASTEXITCODE -ne 0) { throw 'URL batch process regressions failed' }

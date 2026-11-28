@@ -37,6 +37,12 @@ def assess(value):
             return finish('review', 'userinfo-present')
         host = parts.hostname
         port = parts.port
+        if '[' in parts.netloc or ']' in parts.netloc:
+            # Bracketed authority must be exactly an IPv6 literal and optional decimal port.
+            if not re.fullmatch(r'\[[0-9a-fA-F:.]+\](?::[0-9]+)?', parts.netloc):
+                return finish('review', 'ambiguous-host')
+            if not isinstance(ipaddress.ip_address(host), ipaddress.IPv6Address):
+                return finish('review', 'ambiguous-host')
         if parts.netloc.endswith(':') or port == 0:
             return finish('review', 'invalid-port')
         reasons = []
@@ -49,7 +55,8 @@ def assess(value):
             labels = host.split('.')
             if (len(host) > 253 or len(labels) < 2 or
                     not all(LABEL.fullmatch(label) for label in labels) or
-                    not any('a' <= c <= 'z' for c in labels[-1])):
+                    not any('a' <= c <= 'z' for c in labels[-1]) or
+                    re.fullmatch(r'0x[0-9a-f]+', labels[-1])):
                 return finish('review', 'ambiguous-host')
             if any(label.startswith('xn--') for label in labels):
                 reasons.append('idn-label')
@@ -100,6 +107,11 @@ class Fixtures(unittest.TestCase):
     def test_unsupported_and_ambiguous_hosts(self):
         for url in ('file:///fixture', '//example.invalid', 'https:///fixture',
                     'https://single', 'https://example.invalid.', 'https://123.456'):
+            self.assertEqual(assess(url)['priority'], 'review')
+
+    def test_ambiguous_brackets_and_legacy_numeric_host(self):
+        for url in ('https://[v1.example]', 'https://[2001:db8::1]junk',
+                    'https://0x7f.0x0.0x0.0x1'):
             self.assertEqual(assess(url)['priority'], 'review')
 
     def test_input_bounds(self):

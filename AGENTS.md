@@ -26,3 +26,6 @@ Decisione esplicita del titolare del 28/11/2026: completare lotti funzionali, te
 ## [Codex] Rettifica: progressione delle milestone — 2026-11-28
 
 Decisione del titolare: V0.1 Alpha approvata provvisoriamente come milestone di sviluppo, non come validazione tecnica o distribuzione. Passare alla V0.2 e seguire la sequenza in docs/MASTER_PLAN.md; i gate della V0.1 restano obbligatori per la distribuzione, non per i lotti indipendenti. Build finali, niente spese, nessun cambiamento delle policy di sicurezza.
+
+## [Codex] Rettifica: validazione cumulativa V0.4 — 2026-11-28
+Decisione del titolare: completare V0.1–V0.4 e ottenere un unico candidato consolidato, revisionato e validato prima di avanzare operativamente a V0.5. Seguire docs/V04_ACCEPTANCE.md; nessun prototipo equivale a protezione utilizzabile. In caso di blocco completare le attività non dipendenti entro V0.4, senza aggirare gate, costi o autorizzazioni. Conservare la roadmap successiva. Misurare funzionalità accettate senza duplicare commit, build o report.
