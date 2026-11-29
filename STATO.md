@@ -56,3 +56,5 @@ Segue la versione **1.1.0** (`LINEE_GUIDA.md`).
 - 2026-11-28 [Codex] ADE-108: matrice di accettazione cumulativa V0.4; CLI batch URL offline con test di processo e correzione di autorità ambigue. 17 test sintetici locali passati; non integrazione browser, non candidato validato.
 
 - 2026-11-29 [Codex] ADE-109: intake EML locale manuale con sette test sintetici; D02 parziale, autenticazione attendibile e analisi allegati in sandbox ancora aperte.
+
+- 2026-11-29 [Codex] ADE-110: supervisione del parser EML con timeout e validazione del rapporto; 15 test locali (8 nuovi, 7 regressioni); D02 parziale, sandbox OS e autenticazione non verificate.
