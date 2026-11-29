@@ -60,3 +60,5 @@ Segue la versione **1.1.0** (`LINEE_GUIDA.md`).
 - 2026-11-29 [Codex] ADE-110: supervisione del parser EML con timeout e validazione del rapporto; 15 test locali (8 nuovi, 7 regressioni); D02 parziale, sandbox OS e autenticazione non verificate.
 
 - 2026-11-29 [Codex] ADE-111: confronto offline IBAN italiani inseriti manualmente, otto test sintetici; D03 parziale, nessuna verifica titolarità, autorizzazione o integrazione UI.
+
+- 2026-11-29 [Codex] ADE-112: estensione Chromium MV3 in sviluppo per analisi strutturale locale della scheda attiva su richiesta; otto test Node con mock/statici passati; installazione reale, reputazione, QR e review ancora aperti. D01 parziale; nessun requisito completo accettato.
